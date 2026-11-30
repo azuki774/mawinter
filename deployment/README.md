@@ -11,7 +11,7 @@ API 開発用のローカル環境
 ## 前提
 
 - Docker / Podman + compose (docker compose / podman compose) がインストール済み
-- Go 1.25 以上、sql-migrate (`go install github.com/rubenv/sql-migrate/...@latest`)
+- Go 1.26 以上、sql-migrate (`go install github.com/rubenv/sql-migrate/...@latest`)
 - MySQL クライアント (`mysql` コマンド、seed 投入時に使用)
 - パスワード等はテスト用のベタ書き (`root` / `password` / `mawinter`)
 
