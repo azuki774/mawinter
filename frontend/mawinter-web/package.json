@@ -23,5 +23,11 @@
     "@nuxt/eslint": "^1.15.2",
     "eslint": "^10.4.1",
     "typescript-eslint": "^8.60.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "^7.1.0",
+      "tar": "^8.0.0"
+    }
   }
 }
