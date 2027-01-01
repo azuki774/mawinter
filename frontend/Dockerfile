@@ -26,6 +26,8 @@ RUN pnpm run build
 # Production stage
 FROM node:24-alpine AS runner
 
+RUN apk --no-cache upgrade
+
 WORKDIR /app
 
 # 非rootユーザーの作成
