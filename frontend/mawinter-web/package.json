@@ -27,6 +27,7 @@
   "pnpm": {
     "overrides": {
       "cross-spawn": "^7.1.0",
+      "js-yaml": "4.3.3",
       "node-forge": "^1.5.0",
       "postcss-selector-parser": "7.1.8",
       "tar": "^8.0.0",
