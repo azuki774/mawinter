@@ -15,7 +15,7 @@ name: mawinter-apidev
 
 services:
   db:
-    image: docker.io/library/mariadb:10.11.14
+    image: docker.io/library/mariadb:10.11.20
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: password
