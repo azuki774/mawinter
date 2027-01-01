@@ -1,4 +1,4 @@
-FROM docker.io/library/golang:1.26.10 AS builder
+FROM docker.io/library/golang:1.26.12 AS builder
 
 WORKDIR /workspace
 
