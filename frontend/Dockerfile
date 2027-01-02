@@ -34,9 +34,6 @@ WORKDIR /app
 RUN addgroup -g 1001 -S nodejs && \
     adduser -S nuxt -u 1001
 
-# pnpmのインストール
-RUN corepack enable && corepack prepare pnpm@10 --activate
-
 # 必要なファイルのコピー
 COPY --from=builder --chown=nuxt:nodejs /app/.output /app/.output
 COPY --from=builder --chown=nuxt:nodejs /app/package.json /app/package.json
